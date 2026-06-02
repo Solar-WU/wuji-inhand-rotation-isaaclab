@@ -28,7 +28,6 @@
 git clone https://github.com/Solar-WU/wuji-inhand-rotation-isaaclab.git
 cd wuji-inhand-rotation-isaaclab
 
-# 若 Isaac Lab 不在你的 conda/venv 解释器上，用 'PATH_TO_isaaclab.sh -p' 代替 'python'
 python -m pip install -e source/wuji_inhand_rotation
 ```
 
@@ -48,14 +47,13 @@ python scripts/convert_wuji_urdf.py \
 ## 训练
 
 ```bash
-# 先小规模冒烟测试
+# Test
 python scripts/rsl_rl/train.py --task Wuji-Repose-Cube-v0 --num_envs 256 --headless --max_iterations 200
 
-# 正式训练（用你内存能承受的最大 --num_envs）
+# Train
 python scripts/rsl_rl/train.py --task Wuji-Repose-Cube-v0 --num_envs 4096 --headless
 ```
 
-检查点与 TensorBoard 日志写入 `logs/rsl_rl/wuji_repose_cube/<时间戳>/`。
 
 ## 回放
 
@@ -110,7 +108,7 @@ source/wuji_inhand_rotation/wuji_inhand_rotation/
 wuji_hand_description/              # 舞肌灵巧手模型（meshes、urdf、mjcf 等）
 ```
 
-## 引用与版权
+## 版权声明
 
 - **舞肌灵巧手模型** — © [舞肌科技（Wuji Technology）](https://wuji.tech/)。`wuji_hand_description/`
   目录下的手部描述文件（meshes、URDF、MJCF 等）版权归舞肌科技所有，模型一切权利归其所有者；
@@ -118,7 +116,3 @@ wuji_hand_description/              # 舞肌灵巧手模型（meshes、urdf、mj
 - [wuji-mjlab](https://github.com/wuji-technology/wuji-mjlab) — 官方 MuJoCo 实现，本项目在 Isaac Lab 中复现其任务与奖励设计。
 - [Isaac Lab](https://github.com/isaac-sim/IsaacLab) — 本项目所基于的仿真与强化学习框架。
 
-## 许可证
-
-本仓库**代码**以 BSD-3-Clause 许可证发布（见 [LICENSE](LICENSE)），仅适用于项目代码；
-`wuji_hand_description/` 下的舞肌灵巧手模型文件受其所有者条款约束——见上方「引用与版权」。

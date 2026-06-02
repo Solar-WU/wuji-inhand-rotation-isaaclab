@@ -7,4 +7,4 @@ Changelog
 Added
 ^^^^^
 
-* Created an initial template for building an extension or project based on Isaac Lab
+* Added the WujiHand in-hand cube reorientation task (``Wuji-Repose-Cube-v0`` and ``Wuji-Repose-Cube-Play-v0``)

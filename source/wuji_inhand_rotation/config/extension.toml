@@ -7,17 +7,16 @@ version = "0.1.0"
 category = "isaaclab"
 readme  = "README.md"
 
-title = "Extension Template"
+title = "Wuji In-Hand Rotation"
 author = "Isaac Lab Project Developers"
 maintainer = "Isaac Lab Project Developers"
-description="Extension Template for Isaac Lab"
-repository = "https://github.com/isaac-sim/IsaacLab.git"
-keywords = ["extension", "template", "isaaclab"]
+description="In-hand cube reorientation with the Wuji Hand for Isaac Lab"
+repository = "https://github.com/solar-wu/wuji-inhand-rotation-isaaclab.git"
+keywords = ["isaaclab", "manipulation", "in-hand", "reorientation", "wuji"]
 
 [dependencies]
 "isaaclab" = {}
 "isaaclab_assets" = {}
-"isaaclab_mimic" = {}
 "isaaclab_rl" = {}
 "isaaclab_tasks" = {}
 # NOTE: Add additional dependencies here

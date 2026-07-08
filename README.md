@@ -1,4 +1,4 @@
-# WujiHand In-Hand Rotation (Isaac Lab)
+# WujiHand In-Hand Reorientation (Isaac Lab)
 
 **English** | [中文](README_zh.md)
 
